@@ -38,3 +38,6 @@ declaration.
   machines to halting (addition, register sharing); `scripts/life_layout`.
 - [`R-31-provable-layout.md`](R-31-provable-layout.md): the layout LP for proofs: affine formulas,
   17 separation inequalities, timing by residues, 25 certificates; `scripts/life_lp`.
+- [`R-32-verification-in-practice.md`](R-32-verification-in-practice.md): what the verification
+  discipline caught in practice (vacuous conditional theorems, design defects found by Lean,
+  errors found by simulation), from the git history and the agent transcripts.
